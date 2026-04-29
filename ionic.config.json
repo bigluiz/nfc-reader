@@ -1,0 +1,7 @@
+{
+  "name": "nfc-reader",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
